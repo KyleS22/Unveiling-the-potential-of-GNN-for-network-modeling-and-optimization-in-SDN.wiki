@@ -29,3 +29,8 @@ For the second test, we will train the model on nfsnet and synth50, and evaluate
 | readout_units | the number of units as output | Unchanged = 256|
 | learning_rate | The learning rate | Unchanged = 0.001 |
 | T |  | Unchanged = 8|
+
+
+Keeping track of the following metrics:
+
+TODO
