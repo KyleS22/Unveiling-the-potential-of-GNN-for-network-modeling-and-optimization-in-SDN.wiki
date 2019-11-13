@@ -14,7 +14,12 @@ We will test generality of the model by training and testing it on different com
 | nfsnetbw + synth50bw | geantbw|
 
 For each, we will keep track of training and evaluation metrics:
- TODO LIST METRICS
+ - label/mean
+ - loss
+ - Mean Absolute Error
+ - Mean Relative Error
+ - Prediction/mean
+ - Streaming Pearson Correlation (rho)
 
 # Test2: Hyper-parameters
 
@@ -32,5 +37,9 @@ For the second test, we will train the model on nfsnet and synth50, and evaluate
 
 
 Keeping track of the following metrics:
-
-TODO
+ - label/mean
+ - loss
+ - Mean Absolute Error
+ - Mean Relative Error
+ - Prediction/mean
+ - Streaming Pearson Correlation (rho)
