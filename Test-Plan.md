@@ -1,5 +1,5 @@
 # Test1: Generality
-We will test generality of the model by training and testing it on different combinations of the datasets.
+We will test generality of the model by training and testing it on different combinations of the datasets.  It will be run with 50000 training steps.
 
 | Train       | Eval          |
 | ------------- |:-------------:|
@@ -18,7 +18,7 @@ For each, we will keep track of training and evaluation metrics:
 
 # Test2: Hyper-parameters
 
-For the second test, we will train the model on nfsnet and synth50, and evaluate on the geant dataset.  We will vary the hyper-parameters as follows:
+For the second test, we will train the model on nfsnet and synth50, and evaluate on the geant dataset.  It will be run with 50000 training steps.  We will vary the hyper-parameters as follows:
 
 | Name        | Description           | Changes  |
 | ------------- |:-------------:| -----:|
