@@ -3,7 +3,8 @@ Results will be stored in a `json` file of the following format:
 ```
 "test_id: {
     "inputs": {
-        "train_set": "names of sets used for training",
+        "train_set": "name of set used for training",
+        "train_set2": "name of second set used for training",
         "test_set": "names of sets used for testing",
         "num_steps": "The number of training steps",
         "L2": "L2 param value",
