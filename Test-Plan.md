@@ -1,5 +1,5 @@
 # Test1: Generality
-We will test generality of the model by training and testing it on different combinations of the datasets.  It will be run with 50000 training steps.  We will use the default hyperparameters: `l2=0.1` ,`dropout_rate=0.5` ,`link_state_dim=32` ,`path_state_dim=32` ,`readout_units=256` ,`learning_rate=0.001` ,`T=8`
+We will test generality of the model by training and testing it on different combinations of the datasets.  It will be run with 25000 training steps.  We will use the default hyperparameters: `l2=0.1` ,`dropout_rate=0.5` ,`link_state_dim=32` ,`path_state_dim=32` ,`readout_units=256` ,`learning_rate=0.001` ,`T=8`
 
 | Train       | Eval          |
 | ------------- |:-------------:|
